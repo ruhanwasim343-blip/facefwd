@@ -1,9 +1,12 @@
 import React from 'react'
+import Navbar from '../../components/navbar/navbar'
+import Abouthero from '../../components/about-us/hero'
 
 export default function AboutUs() {
   return (
-    <div>
-      
-    </div>
+    <>
+      <Navbar/>
+      <Abouthero/>
+    </>
   )
 }

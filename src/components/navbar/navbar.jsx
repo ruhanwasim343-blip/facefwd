@@ -29,7 +29,7 @@ export default function Navbar() {
                             </Link>
                         </li>
                         <li>
-                            <Link to="/about" className="hover:text-black transition">
+                            <Link to="/about-us" className="hover:text-black transition">
                                 About
                             </Link>
                         </li>
