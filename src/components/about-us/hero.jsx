@@ -1,5 +1,6 @@
 import React from 'react'
 import { Button } from '../ui/button'
+
 export default function Abouthero() {
     return (
         <>
@@ -38,7 +39,7 @@ export default function Abouthero() {
                     </div>
 
                     <div className="mt-4">
-                        <Button variant="purple" className="px-36">
+                        <Button variant="purple" className="px-20 md:px-36">
                             Book a Demo
                         </Button>
                     </div>
@@ -46,6 +47,7 @@ export default function Abouthero() {
                 </div>
             </div>
 
+        
         </>
     )
 }

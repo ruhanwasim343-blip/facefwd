@@ -12,7 +12,9 @@ export default function Navbar() {
                 <div className="col-span-12 md:col-span-2 flex items-center">
 
                     {/* Logo */}
-                    <img src="/assets/logo.svg" alt="Logo" className="h-8" />
+                    <Link to="/">
+                        <img src="/assets/logo.svg" alt="Logo" className="h-8 cursor-pointer"/>
+                    </Link>
 
                     {/* Hamburger (Mobile Only) */}
                     <div className="md:hidden gap-1 col-span-12 md:col-span-2 flex items-center ml-auto">
@@ -34,7 +36,7 @@ export default function Navbar() {
                             </Link>
                         </li>
                         <li>
-                            <Link to="/services" className="hover:text-black transition">
+                            <Link to="/talent" className="hover:text-black transition">
                                 Talent
                             </Link>
                         </li>
@@ -53,7 +55,7 @@ export default function Navbar() {
 
                 {/* Right - Button */}
                 <div className="hidden md:flex col-span-2 justify-end">
-                    <button className="bg-[#0D2557] text-white text-xs lg:text-[16px] px-6 py-2 rounded-full hover:bg-gray-800 transition">
+                    <button className="bg-[#0D2557] text-white text-xs lg:text-[16px] px-6 py-2 rounded-full hover:bg-gray-800 transition cursor-pointer">
                         Get Started
                     </button>
                 </div>
